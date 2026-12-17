@@ -224,8 +224,7 @@ private fun SnakeRushApp() {
             else -> {
                 GlassCard {
                     Text("SẴN SÀNG CHƯA?",color=Mint,fontWeight=FontWeight.Bold,fontSize=12.sp,letterSpacing=2.sp)
-                    Text("Nuốt mồi,
-né va chạm.",color=White,fontWeight=FontWeight.Black,fontSize=34.sp,lineHeight=39.sp)
+                    Text("Nuốt mồi,\nné va chạm.",color=White,fontWeight=FontWeight.Black,fontSize=34.sp,lineHeight=39.sp)
                     Text("Một trò rắn săn mồi nhỏ gọn với nhiều thử thách.",color=Muted,fontSize=14.sp)
                     Spacer(Modifier.height(12.dp))
                     Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(8.dp)) {
